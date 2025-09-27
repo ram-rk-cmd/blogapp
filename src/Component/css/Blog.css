@@ -1,0 +1,15 @@
+.blog {
+  padding: 30px;
+}
+
+.posts {
+  display: flex;
+  gap: 20px;
+}
+
+.post {
+  border: 1px solid #ddd;
+  padding: 15px;
+  width: 30%;
+  background: #fafafa;
+}
